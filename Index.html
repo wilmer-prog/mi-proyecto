@@ -1,0 +1,52 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head>     
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>Implementación de Conjuntos con Árboles Binarios de Búsqueda</title>     
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+<body>     
+    <div class="window">         
+        <div class="window-header">             
+            <div class="window-button red"></div>             
+            <div class="window-button yellow"></div>             
+            <div class="window-button green"></div>             
+            <div class="window-title">Implementación de Conjuntos con Árboles Binarios de Búsqueda</div>         
+        </div>         
+        <div class="window-content">             
+            <div class="controls">                 
+                <label for="elementInput">Elemento:</label>                 
+                <input type="text" id="elementInput" placeholder="Ingrese un valor">                 
+                <button id="insertBtn">Insertar</button>                 
+                <button id="unionBtn">Unión U</button>                 
+                <button id="intersectionBtn">Intersección ∩</button>                 
+                <button id="differenceBtn">Diferencia -</button>             
+            </div>
+            
+            <div class="mensaje" id="mensaje"></div>
+            
+            <div class="table-container">                 
+                <table>                     
+                    <thead>                         
+                        <tr>                             
+                            <th>Árbol 1</th>                             
+                            <th>Árbol 2</th>                             
+                            <th>Resultado</th>                         
+                        </tr>                     
+                    </thead>                     
+                    <tbody>                         
+                        <tr>                             
+                            <td id="tree1"></td>                             
+                            <td id="tree2"></td>                             
+                            <td id="resultTree"></td>                         
+                        </tr>                     
+                    </tbody>                 
+                </table>             
+            </div>                     
+        </div>     
+    </div>
+    
+    <script src="script.js"></script> 
+</body> 
+</html>
